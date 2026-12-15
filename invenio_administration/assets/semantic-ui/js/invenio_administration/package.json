@@ -20,7 +20,7 @@
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-overridable": "^1.0.0",
-    "semantic-ui-react": "^3.0.0-beta.2",
+    "semantic-ui-react": "npm:react-fomantic-ui@^3.0.0",
     "vitest": "^5.1.0"
   }
 }
